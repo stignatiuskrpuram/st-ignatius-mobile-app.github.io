@@ -1,0 +1,684 @@
+{
+ "schema_version": "1.0",
+ "church": {
+  "name": "St. Ignatius JSO Church",
+  "short_name": "St. Ignatius",
+  "location": "K R Puram, Bengaluru",
+  "state": "Karnataka",
+  "country": "India",
+  "tagline_ml": "സെന്റ് ഇഗ്നാത്തിയോസ് യാക്കോബായ സുറിയാനി ഓർത്തഡോക്സ് പള്ളി",
+  "website": "https://www.stignatiusjsoc.com/",
+  "email": "stignatiusjsochurch@gmail.com",
+  "phone": "+91 81233 16430",
+  "whatsapp": "+91 81233 16430",
+  "whatsapp_group": "https://chat.whatsapp.com/1iqyjlOGJcIAlnTrW3Liae",
+  "map_url": "https://maps.app.goo.gl/EqEXSC6EFXfaqggaA",
+  "patron_image": "assets/img/patron-roundel.jpg",
+  "patron_image_full": "assets/img/patron-full.jpg",
+  "church_image": "assets/img/church-hero.jpg",
+  "patron_caption": "Patron saint artwork, as supplied by the parish",
+  "patron_image_hero": "assets/img/patron-hero.jpg",
+  "geo": {
+   "lat": 12.99641,
+   "lng": 77.6785,
+   "source": "Church location pin shared by the parish (Google Maps link), December 2026"
+  }
+ },
+ "contacts": [
+  {
+   "id": "vicar",
+   "group": "church",
+   "designation": "Vicar",
+   "name": "Rev. Fr. Shiju Kurian",
+   "phone": "+91 98476 83842",
+   "whatsapp": "+91 98476 83842",
+   "photo": null,
+   "order": 1,
+   "published": true
+  },
+  {
+   "id": "vp",
+   "group": "church",
+   "designation": "Vice President",
+   "name": "Mr. P. I. Mathai",
+   "phone": "+91 94814 72354",
+   "whatsapp": "+91 94814 72354",
+   "photo": null,
+   "order": 2,
+   "published": true
+  },
+  {
+   "id": "sec",
+   "group": "church",
+   "designation": "Secretary",
+   "name": "Ms. Drisya Renjit",
+   "phone": "+91 98452 92128",
+   "whatsapp": "+91 98452 92128",
+   "photo": null,
+   "order": 3,
+   "published": true
+  },
+  {
+   "id": "jsec",
+   "group": "church",
+   "designation": "Joint Secretary",
+   "name": "Ms. Susan Chacko",
+   "phone": "+91 95913 73595",
+   "whatsapp": "+91 95913 73595",
+   "photo": null,
+   "order": 4,
+   "published": true
+  },
+  {
+   "id": "tre",
+   "group": "church",
+   "designation": "Treasurer",
+   "name": "Mr. Anil Kuriakose",
+   "phone": "+91 92431 00322",
+   "whatsapp": "+91 92431 00322",
+   "photo": null,
+   "order": 5,
+   "published": true
+  },
+  {
+   "id": "jtre",
+   "group": "church",
+   "designation": "Joint Treasurer",
+   "name": "Mr. Pramod C. Peter",
+   "phone": "+91 98451 01801",
+   "whatsapp": "+91 98451 01801",
+   "photo": null,
+   "order": 6,
+   "published": true
+  },
+  {
+   "id": "trust-ch",
+   "group": "trust",
+   "designation": "Chairman",
+   "name": "Rev. Fr. Shiju Kurian",
+   "phone": "+91 98476 83842",
+   "whatsapp": "+91 98476 83842",
+   "photo": null,
+   "order": 1,
+   "published": true
+  },
+  {
+   "id": "trust-vp",
+   "group": "trust",
+   "designation": "Vice President",
+   "name": "Mr. I. K. Varghese",
+   "phone": "+91 93412 28975",
+   "whatsapp": "+91 93412 28975",
+   "photo": null,
+   "order": 2,
+   "published": true
+  },
+  {
+   "id": "trust-sec",
+   "group": "trust",
+   "designation": "Secretary",
+   "name": "Mr. P. C. Mathew",
+   "phone": "+91 94484 53070",
+   "whatsapp": "+91 94484 53070",
+   "photo": null,
+   "order": 3,
+   "published": true
+  },
+  {
+   "id": "trust-tre",
+   "group": "trust",
+   "designation": "Treasurer",
+   "name": "Mr. Raju John",
+   "phone": "+91 99456 81836",
+   "whatsapp": "+91 99456 81836",
+   "photo": null,
+   "order": 4,
+   "published": true
+  },
+  {
+   "id": "ss-hm",
+   "group": "sunday-school",
+   "designation": "Headmaster",
+   "name": "Linson Joseph",
+   "phone": "+91 98453 42140",
+   "whatsapp": "+91 98453 42140",
+   "photo": null,
+   "order": 1,
+   "published": true
+  },
+  {
+   "id": "ya-sec",
+   "group": "youth",
+   "designation": "Secretary",
+   "name": "Mr. Jeevan John Jacob",
+   "phone": "+91 91084 20765",
+   "whatsapp": "+91 91084 20765",
+   "photo": null,
+   "order": 1,
+   "published": true
+  },
+  {
+   "id": "vs-sec",
+   "group": "vanitha",
+   "designation": "Secretary",
+   "name": "Dr. Gracy Philip",
+   "phone": "+91 94498 30571",
+   "whatsapp": "+91 94498 30571",
+   "photo": null,
+   "order": 1,
+   "published": true
+  }
+ ],
+ "services": [
+  {
+   "id": "morning-prayer",
+   "title": "Morning Prayer",
+   "rule": {
+    "freq": "weekly",
+    "byday": "SU"
+   },
+   "start": "07:30",
+   "end": null,
+   "location": "Church",
+   "online": false,
+   "category": "service",
+   "featured": true,
+   "group": "Sunday Service"
+  },
+  {
+   "id": "qurbana",
+   "title": "Holy Qurbana",
+   "rule": {
+    "freq": "weekly",
+    "byday": "SU"
+   },
+   "start": "08:30",
+   "end": null,
+   "location": "Church",
+   "online": false,
+   "category": "service",
+   "featured": true,
+   "group": "Sunday Service"
+  },
+  {
+   "id": "intercession-weekly",
+   "title": "Intercession Prayer",
+   "rule": {
+    "freq": "weekly",
+    "byday": "SU"
+   },
+   "start": null,
+   "end": null,
+   "time_text": "During Holy Qurbana",
+   "location": "Church",
+   "online": false,
+   "category": "service",
+   "featured": true,
+   "sort": "08:31",
+   "group": "Sunday Service"
+  },
+  {
+   "id": "sunday-school",
+   "title": "Sunday School",
+   "rule": {
+    "freq": "weekly",
+    "byday": "SU"
+   },
+   "start": "10:45",
+   "end": "12:00",
+   "location": "Church premises",
+   "online": false,
+   "category": "organisation",
+   "org": "sunday-school",
+   "featured": false
+  },
+  {
+   "id": "bible-class",
+   "title": "Bible Class – Online",
+   "rule": {
+    "freq": "weekly",
+    "byday": "TH"
+   },
+   "start": "20:30",
+   "end": "21:30",
+   "online": true,
+   "category": "service",
+   "featured": false
+  },
+  {
+   "id": "fasting-prayer",
+   "title": "Fasting Prayer – Online",
+   "rule": {
+    "freq": "weekly",
+    "byday": "FR"
+   },
+   "start": "11:00",
+   "end": "12:00",
+   "online": true,
+   "category": "service",
+   "featured": false
+  },
+  {
+   "id": "intercession",
+   "title": "Intercession Prayer and Monthly Feast – St. Ignatius Elias III",
+   "rule": {
+    "freq": "monthly",
+    "byday": "SU",
+    "after_day": 13
+   },
+   "start": null,
+   "end": null,
+   "category": "service",
+   "note": "Sunday after the 13th, every month",
+   "featured": true,
+   "short_title": "Monthly Feast – St. Ignatius Elias III"
+  },
+  {
+   "id": "youth-meeting",
+   "title": "Youth Association",
+   "rule": {
+    "freq": "weekly",
+    "byday": "SU"
+   },
+   "start": null,
+   "end": null,
+   "category": "organisation",
+   "org": "youth",
+   "featured": false,
+   "note": "Every Sunday",
+   "time_text": "After Holy Qurbana",
+   "sort": "09:45"
+  },
+  {
+   "id": "vanitha-meeting",
+   "title": "Vanitha Samajam",
+   "rule": {
+    "freq": "weekly",
+    "byday": "SU"
+   },
+   "start": null,
+   "end": null,
+   "category": "organisation",
+   "org": "vanitha",
+   "featured": false,
+   "note": "Every Sunday",
+   "time_text": "After Holy Qurbana",
+   "sort": "09:45"
+  }
+ ],
+ "overrides": [],
+ "events": [
+  {
+   "id": "main-feast-2027",
+   "title": "Main Feast and Harvest Festival",
+   "start": "2027-02-06",
+   "end": "2027-02-07",
+   "kind": "parish",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "great-lent-2027",
+   "title": "Great Lent begins (morning)",
+   "start": "2027-02-08",
+   "end": null,
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "hosanna-2027",
+   "title": "Hosanna – Palm Sunday",
+   "start": "2027-03-21",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "passion-week-2027",
+   "title": "Passion Week",
+   "start": "2027-03-21",
+   "end": "2027-03-27",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "maundy-2027",
+   "title": "Maundy Thursday",
+   "start": "2027-03-25",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "good-friday-2027",
+   "title": "Good Friday",
+   "start": "2027-03-26",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "easter-2027",
+   "title": "Easter – Resurrection",
+   "start": "2027-03-28",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "ascension-2027",
+   "title": "Ascension of Our Lord",
+   "start": "2027-05-06",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "st-george-2027",
+   "title": "Feast of St. George",
+   "start": null,
+   "month": "2027-05",
+   "date_status": "to_be_confirmed",
+   "kind": "parish",
+   "importance": "high",
+   "source": "Parish poster",
+   "note": "Date to be confirmed. The liturgical calendar commemorates St George on 23 April."
+  },
+  {
+   "id": "pentecost-2027",
+   "title": "Pentecost",
+   "start": "2027-05-16",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "assumption-2027",
+   "title": "Assumption of St. Mary",
+   "start": "2027-08-15",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "eight-day-lent-2027",
+   "title": "Eight-Day Lent of St. Mary",
+   "start": "2027-09-01",
+   "end": "2027-09-08",
+   "kind": "parish",
+   "importance": "major",
+   "source": "Parish poster",
+   "fast": true
+  },
+  {
+   "id": "akhanda-2027",
+   "title": "Akhanda Prarthana – 24-hour prayer",
+   "start": null,
+   "month": "2027-10",
+   "date_status": "to_be_confirmed",
+   "kind": "parish",
+   "importance": "high",
+   "source": "Parish poster",
+   "note": "Second or third week of October – exact date to be confirmed."
+  },
+  {
+   "id": "st-gregorios-2027",
+   "title": "Feast of St. Gregorios",
+   "start": "2027-10-31",
+   "end": "2027-11-01",
+   "kind": "parish",
+   "importance": "major",
+   "source": "Parish poster"
+  },
+  {
+   "id": "christmas-2027",
+   "title": "Christmas",
+   "start": "2027-12-25",
+   "kind": "liturgical",
+   "importance": "major",
+   "source": "Parish poster"
+  }
+ ],
+ "announcements": [],
+ "organisations": [
+  {
+   "id": "sunday-school",
+   "name": "St. Ignatius Sunday School",
+   "short": "Sunday School",
+   "meeting": "Every Sunday, 10:45 AM – 12:00 noon",
+   "intro": null,
+   "sections": [
+    {
+     "key": "announcements",
+     "title": "Announcements",
+     "body": null
+    },
+    {
+     "key": "academic-calendar",
+     "title": "Academic calendar",
+     "body": null
+    },
+    {
+     "key": "exams",
+     "title": "Examination schedule",
+     "body": null
+    },
+    {
+     "key": "programs",
+     "title": "Programs and activities",
+     "body": null
+    },
+    {
+     "key": "teachers",
+     "title": "Teachers and office bearers",
+     "body": null
+    },
+    {
+     "key": "resources",
+     "title": "Student resources",
+     "body": null
+    },
+    {
+     "key": "exam-companion",
+     "title": "Examination Companion",
+     "body": null
+    }
+   ],
+   "links": [],
+   "photos": [],
+   "documents": []
+  },
+  {
+   "id": "youth",
+   "name": "St. Ignatius JSO Youth Association",
+   "short": "Youth Association",
+   "meeting": "Every Sunday, after Holy Qurbana",
+   "intro": "Official youth association of St. Ignatius Jacobite Syrian Orthodox Church, K. R. Puram, Bangalore.",
+   "sections": [
+    {
+     "key": "programs",
+     "title": "Upcoming programs",
+     "body": null
+    },
+    {
+     "key": "activities",
+     "title": "Activities",
+     "body": null
+    }
+   ],
+   "links": [
+    {
+     "label": "Instagram",
+     "url": "https://instagram.com/st.ignatiusjsoya_bangalore",
+     "kind": "instagram"
+    },
+    {
+     "label": "YouTube",
+     "url": "https://youtube.com/@ignatiusyouth7911",
+     "kind": "youtube"
+    },
+    {
+     "label": "Youth WhatsApp group",
+     "url": "https://chat.whatsapp.com/I4YZRyfJIH13WklGgg6P3G",
+     "kind": "whatsapp"
+    },
+    {
+     "label": "Church location",
+     "url": "https://www.google.com/maps/place/?q=place_id:ChIJGQh7uhURrjsR5-_A3BhXUfs",
+     "kind": "map"
+    }
+   ],
+   "link_notes": [
+    "The Linktree \"Contact Us\" item has no public link (it needs JavaScript on Linktree). Add it here once confirmed."
+   ],
+   "photos": [],
+   "documents": []
+  },
+  {
+   "id": "vanitha",
+   "name": "Vanitha Samajam",
+   "short": "Vanitha Samajam",
+   "meeting": "Every Sunday, after Holy Qurbana",
+   "intro": null,
+   "sections": [
+    {
+     "key": "activities",
+     "title": "Activities",
+     "body": null
+    },
+    {
+     "key": "prayer-meetings",
+     "title": "Prayer meetings",
+     "body": null
+    },
+    {
+     "key": "programs",
+     "title": "Upcoming programs",
+     "body": null
+    }
+   ],
+   "links": [],
+   "photos": [],
+   "documents": []
+  },
+  {
+   "id": "trust",
+   "name": "St. Ignatius Church Trust",
+   "short": "Church Trust",
+   "meeting": null,
+   "intro": null,
+   "sections": [
+    {
+     "key": "activities",
+     "title": "Trust activities",
+     "body": null
+    },
+    {
+     "key": "projects",
+     "title": "Projects",
+     "body": null
+    }
+   ],
+   "links": [],
+   "photos": [],
+   "documents": []
+  },
+  {
+   "id": "school",
+   "name": "St. Ignatius Public School",
+   "short": "Public School",
+   "meeting": null,
+   "intro": null,
+   "sections": [
+    {
+     "key": "admissions",
+     "title": "Admissions",
+     "body": null
+    },
+    {
+     "key": "activities",
+     "title": "School activities",
+     "body": null
+    }
+   ],
+   "links": [],
+   "photos": [],
+   "documents": [],
+   "tagline": "Learn • Grow • Shine",
+   "headline": "A Brighter Future Begins Here",
+   "admissions_open": true,
+   "admissions_title": "Admission Open",
+   "classes": [
+    "Daycare",
+    "Play Group",
+    "Nursery",
+    "LKG",
+    "UKG"
+   ],
+   "highlights": [
+    "Excellent Curriculum",
+    "Modern Facilities",
+    "Caring & Experienced Teachers",
+    "Safe & Supportive Environment"
+   ],
+   "closing": "Give your child the best start in life!",
+   "phone": "+91 88807 08007",
+   "address": "St. Ignatius Public School, Near Kaveri Water Tank, Venkatappa Reddy Layout, A. Narayanapura, K.R. Puram, Bengaluru 560016",
+   "map_url": "https://www.google.com/maps/search/?api=1&query=St.%20Ignatius%20Public%20School%2C%20Near%20Kaveri%20Water%20Tank%2C%20Venkatappa%20Reddy%20Layout%2C%20A.%20Narayanapura%2C%20K.R.%20Puram%2C%20Bengaluru%20560016",
+   "source": "School admission poster (21.5 × 28 cm), supplied by the parish, December 2026",
+   "logo": "assets/img/school-logo.png"
+  }
+ ],
+ "payment": {
+  "qr_display": "assets/img/upi-qr-display.jpg",
+  "qr_original": "assets/img/upi-qr-original.png",
+  "payee_name": "St.Ignatius Church - KR Puram",
+  "upi_mobile": "+91 81233 16430",
+  "upi_id": "stignatiusjsochurch-1@okicici",
+  "upi_uri": "upi://pay?pa=stignatiusjsochurch-1@okicici&pn=St.Ignatius%20Church%20-%20KR%20Puram&aid=uGICAgICfrq2nHQ&cu=INR",
+  "upi_id_source": "Decoded from the supplied church QR image; tap-to-pay enabled at the parish's request (20 Dec 2026). Test with ₹1 before announcing.",
+  "upi_id_verified": true,
+  "instructions": [
+   "Tap the UPI number (or “Pay with a UPI app”) to open Google Pay, PhonePe, Paytm, BHIM or your bank app, or scan the QR code.",
+   "Check that the payee shows “St.Ignatius Church - KR Puram” before you pay.",
+   "For a bank transfer (NEFT / IMPS / RTGS), use the account details below.",
+   "Add the purpose in the payment note so the office can record it."
+  ],
+  "purposes": [
+   "Church donation",
+   "Offering",
+   "Feast contribution",
+   "Sunday School contribution",
+   "Other church payment"
+  ],
+  "bank_account_name": "ST IGNATIUS JACOBITE SYRIAN ORTHODOX CHURCH",
+  "bank_account_number": "2373201001165",
+  "bank_account_type": "Current Account",
+  "bank_ifsc": "CNRB0002373",
+  "bank_name": "Canara Bank"
+ },
+ "links": [
+  {
+   "label": "Official website",
+   "url": "https://www.stignatiusjsoc.com/",
+   "kind": "web"
+  }
+ ],
+ "config": {
+  "timezone": "Asia/Kolkata",
+  "default_language": "en",
+  "languages": [
+   "en",
+   "ml"
+  ],
+  "bible_link_template": "https://www.biblegateway.com/passage/?search={q}&version={v}",
+  "bible_version": "NKJV",
+  "bible_version_deuterocanon": "NRSVUE",
+  "mode": "standalone",
+  "redirect_url": null,
+  "cms_api_base": null,
+  "upcoming_days": 7
+ }
+}

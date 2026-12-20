@@ -1,0 +1,10 @@
+{
+ "years": [
+  2026,
+  2027
+ ],
+ "files": {
+  "2026": "data/calendar-2026.json",
+  "2027": "data/calendar-2027.json"
+ }
+}
